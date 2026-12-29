@@ -7,7 +7,7 @@ Overall coursework grade **85/100** across both tasks · Task 2 of 2
 
 For the computer vision part of my second-year Applied Machine Learning coursework, I had to predict five points on a face from an image. I trained a Ridge regression model and a small convolutional neural network (CNN) to locate the eyes, the nose and both corners of the mouth.
 
-What surprised me most was how well Ridge worked with just **64 × 64 grayscale images**. It achieved the lowest mean validation error, even when I compared it with the CNN I built in PyTorch.
+Ridge worked very well with just **64 × 64 grayscale images**. It achieved the lowest mean validation error, even when I compared it with the CNN I built in PyTorch.
 
 > 📄 **[Read my full coursework report!](report.pdf)** My detailed analysis starts in **Section 2, “Task 2: Face Alignment”**, at the bottom of page 6. The first part covers my separate NLP project.
 
