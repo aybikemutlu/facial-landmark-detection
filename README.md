@@ -5,7 +5,7 @@ Overall coursework grade **85/100** across both tasks · Task 2 of 2
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![scikit-image](https://img.shields.io/badge/scikit--image-3977A6)
 
-For the computer vision part of my second-year coursework, I had to predict five points on a face from an image. I trained a Ridge regression model and a small convolutional neural network (CNN) to locate the eyes, the nose and both corners of the mouth.
+For the computer vision part of my second-year Applied Machine Learning coursework, I had to predict five points on a face from an image. I trained a Ridge regression model and a small convolutional neural network (CNN) to locate the eyes, the nose and both corners of the mouth.
 
 What surprised me most was how well Ridge worked with just **64 × 64 grayscale images**. It achieved the lowest mean validation error, even when I compared it with the CNN I built in PyTorch.
 
