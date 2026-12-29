@@ -9,7 +9,7 @@ For the computer vision part of my second-year Applied Machine Learning coursewo
 
 Ridge worked very well with just **64 × 64 grayscale images**. It achieved the lowest mean validation error, even when I compared it with the CNN I built in PyTorch.
 
-> 📄 **[Read my full coursework report!](report.pdf)** My detailed analysis starts in **Section 2, “Task 2: Face Alignment”**, at the bottom of page 6. The first part covers my separate NLP project [sentiment analysis with noisy labels](https://github.com/aybikemutlu/sentiment-analysis-with-noisy-labels)
+> 📄 **[Read my full coursework report!](report.pdf)** My detailed analysis starts in **Section 2, “Task 2: Face Alignment”**, at the bottom of page 6. The first part covers my separate NLP project [(sentiment analysis with noisy labels)](https://github.com/aybikemutlu/sentiment-analysis-with-noisy-labels)
 
 ## Where did the model get it right?
 
